@@ -1,6 +1,7 @@
 Team 7
 Introduction
-|SL.NO| Roll no.| USN| Name| Phone no.|
+|SL.NO| Roll no.| USN| Name| Phone no|
+|-----|---------|----|-----|---------|
 |1.|1052|01FE22BEV018|Pratiksha Kulkarni|8220540736|
 |2.|1049|01FE22BEV015|Veena.s.kulkarni|9148657340|
 |3.|1008|01FE22BCS087|Atthar Faizan|7697072257|
