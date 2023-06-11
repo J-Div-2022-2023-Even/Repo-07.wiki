@@ -1,0 +1,10 @@
+***MOTOR SIZING***
+***
+ANGLE OF CONTACT-31.776
+LENGTH OF CONVEYER BELT-180mm
+
+***ADAPTER SIZING***
+***
+DC gear motor-12v,300mA adapter
+SERVO motor-5v,650mA adapter
+
