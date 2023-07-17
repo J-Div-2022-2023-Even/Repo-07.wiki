@@ -14,6 +14,10 @@
 
 
 ALTERNATIVE
-Acrylic sheet->plexi glass
-foam sheet->plexiglass
-lclamp->aluminium clamp
+1)Acrylic sheet->plexi glass,polycarbonate,glass,recycled plastic sheets
+
+
+2)foam sheet->plexiglass,cork sheet,natural rubber
+
+
+3)lclamp->aluminium clamp,wood clamp,plastic clamp,composite clamp
